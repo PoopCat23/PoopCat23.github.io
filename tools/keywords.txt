@@ -1,0 +1,7 @@
+# Search terms for the keyword outlier finder (YouTube Shorts, last 90 days). One per line.
+# Each line costs 1 search call plus a few dozen Data API units. Keep it to 6 or fewer.
+civil engineering
+structural engineering
+bridge construction
+concrete construction
+geotechnical engineering

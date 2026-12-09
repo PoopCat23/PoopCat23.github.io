@@ -1,0 +1,3 @@
+# Competitor channels for The Civil Side's outlier finder.
+# One per line: a handle (@name) or a channel ID (UC...). Up to 10.
+# Lines starting with # are ignored. The Friday run proposes channels; add the ones you confirm.
